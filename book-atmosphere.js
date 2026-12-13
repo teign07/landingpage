@@ -25,7 +25,7 @@
   const colors=['243,186,110','255,219,143','92,204,204','179,148,250'];
   const rgba=(rgb,a)=>`rgba(${rgb},${clamp(a)})`;
   const lamp='255,230,173',haloColor='199,184,133',wingColor='255,240,204',contour='51,36,20';
-  let width=0,height=0,book=null,frame=0,last=0,time=6.5,startledAt=-100,flee={x:.9,y:.12};
+  let width=0,height=0,book=null,tabsRect=null,frame=0,last=0,time=6.5,startledAt=-100,flee={x:.9,y:.12};
   let geometryDirty=true,paused=false,lastPoint=null;
   // The canvas stays transparent to the Book. Only her little resting place
   // receives a click; a focused or hovered Pixie waits for the reader.
@@ -152,6 +152,7 @@
     const stage=document.querySelector('#book-stage');
     const board=stage?.querySelector('.book-board');
     book=board && !document.querySelector('#reading-room')?.hidden?board.getBoundingClientRect():null;
+    tabsRect=book?stage.querySelector('nav[aria-label="Book bookmarks"]')?.getBoundingClientRect()||null:null;
     geometryDirty=false;
   }
   function settleAt(t){
@@ -164,10 +165,14 @@
   function startled(t){const elapsed=t-startledAt;return elapsed<0 || elapsed>=2.6?0:elapsed<.22?smooth(elapsed/.22):smooth((2.6-elapsed)/2.38);}
   function perch(t){
     if(!book)return{x:width*.72,y:height*.16};
+    // She lands ON the Book: the leather rim above the page, the fore-edge below
+    // the tabs, and the rim along the bottom. Never in the air beside it.
     const spots=[
-      {x:book.left+28,y:Math.max(28,book.top-26)},
-      book.right+52<width?{x:book.right+28,y:book.top+book.height*.28-7}:{x:book.right-28,y:Math.max(28,book.top-26)},
-      {x:book.left+book.width*.36,y:Math.min(height-28,book.bottom+28)}
+      {x:book.left+book.width*.16,y:Math.max(14,book.top+12)},
+      tabsRect && tabsRect.bottom+26<book.bottom-24
+        ?{x:Math.min(width-14,book.right-16),y:tabsRect.bottom+26}
+        :{x:Math.min(width-14,book.right-34),y:Math.max(14,book.top+12)},
+      {x:book.left+book.width*.36,y:Math.min(height-14,book.bottom-9)}
     ];
     return spots[Math.floor(t/19)%spots.length];
   }
