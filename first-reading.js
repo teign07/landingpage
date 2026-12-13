@@ -51,7 +51,7 @@
   // The science, physical editions and prices come first; gifts wait until the braid has been shown.
   // Story choices still precede their replies and the braid that remembers them.
   const readingOrder=[
-    'frontispiece','about','loop','meet-wicker','about-more','first-yes','curse','first-write','first-magic',
+    'frontispiece','about','loop','meet-wicker','curse','about-more','first-yes','first-write','first-magic',
     'editions','sample-issues','first-yours','plans','first-back','first-cats',
     'how','first-anyway','first-return',
     'nightly-braid','between-nightly-braid','gifting','between-editions',
