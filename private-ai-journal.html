@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action https://buttondown.com; script-src 'none'; style-src 'self'; img-src 'self' data:; upgrade-insecure-requests">
+  <title>A private AI journal that runs on your iPhone · ReEnchanted</title>
+  <meta name="description" content="ReEnchanted's AI is a Gemma model that runs on your iPhone or iPad. No account, no cloud, and your journal stays on your device. What it does, what leaves the phone and the downsides.">
+  <link rel="canonical" href="https://reenchanted.app/private-ai-journal.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0e101c">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ReEnchanted">
+  <meta property="og:title" content="A private journal with AI that runs on your phone">
+  <meta property="og:description" content="What runs on the device, what leaves it and the trade-offs of a small on-device model.">
+  <meta property="og:url" content="https://reenchanted.app/private-ai-journal.html">
+  <meta property="og:image" content="https://reenchanted.app/assets/og-card.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="./guides.css?v=3">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "A private journal with AI that runs on your phone",
+      "description": "ReEnchanted's AI is a Gemma model that runs on your iPhone or iPad. No account, no cloud, and your journal stays on your device. What it does, what leaves the phone and the downsides.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": "https://reenchanted.app/private-ai-journal.html",
+      "image": "https://reenchanted.app/assets/og-card.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "ReEnchanted",
+        "url": "https://reenchanted.app/"
+      },
+      "publisher": {
+        "@id": "https://reenchanted.app/#organization"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header class="guide-header">
+    <a class="guide-brand" href="./">ReEnchanted</a>
+    <a class="guide-open" href="./">Open the Book →</a>
+  </header>
+
+  <main class="guide">
+    <p class="eyebrow">Guide · 14 December 2026</p>
+    <h1>A private journal with AI that runs on your phone</h1>
+
+    <p>Lots of journal apps have AI features now. When an AI feature runs in the cloud, what you wrote is sent to a server so a model there can read it. For a journal, that's worth knowing before you start.</p>
+    <p>ReEnchanted's AI runs on your iPhone or iPad. This page covers what that means in practice, including the downsides.</p>
+
+    <h2>What stays and what leaves</h2>
+    <div class="table-wrap">
+      <table class="compare">
+        <caption class="visually-hidden">Where each part of ReEnchanted runs</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Where it happens</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Your Pages, photos and voice notes</th><td>On your device</td></tr>
+          <tr><th scope="row">The AI that writes your nightly tale</th><td>On your device, after a one-time download</td></tr>
+          <tr><th scope="row">An account</th><td>There isn't one</td></tr>
+          <tr><th scope="row">Each month's new story</th><td>Downloaded from our server with a random ID that isn't tied to you</td></tr>
+          <tr><th scope="row">Printed books</th><td>Stripe takes payment and Lulu prints, only when you order</td></tr>
+          <tr><th scope="row">News and reference feeds</th><td>Fetched straight from their publishers, only if you turn them on</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="checked">Full details are in <a href="./privacy.html">the privacy policy</a>.</p>
+
+    <h2>The model</h2>
+    <p>The AI is optional. It's Gemma, an open model made by Google, in a version packaged for Apple devices by the MLX community. You download it once from Hugging Face, and nothing about you is sent with the download. After that it runs on your device and doesn't need a connection.</p>
+    <p>The app picks a size that your device can run:</p>
+    <ul>
+      <li>Gemma 4 E4B, about 5.2 GB, on devices with plenty of memory</li>
+      <li>Gemma 4 E2B, about 3.6 GB, on most recent iPhones</li>
+      <li>A smaller Gemma 3 model on older devices</li>
+    </ul>
+    <p>Google made the model but never sees your journal.</p>
+
+    <h2>What it does</h2>
+    <p>It writes from the parts of your journal it's allowed to use: the nightly tale about your day, scenes in the month's story, letters from the characters and notes in the margins. On devices that can manage it, it can also look at a small copy of a photo you kept.</p>
+    <figure class="book-quote">
+      <img src="./assets/book/marginalia/marginalia-goblin-shushing.webp" alt="" width="160" height="120" loading="lazy">
+      <blockquote><p>“Yes, I use AI. It stays inside the covers.”</p></blockquote>
+      <figcaption>The Book, in ReEnchanted</figcaption>
+    </figure>
+
+    <h2>The downsides</h2>
+    <ul class="tips">
+      <li><strong>It's a big download.</strong> Between about 3.6 and 5.2 GB on recent devices.</li>
+      <li><strong>A small model writes less well than a big cloud one.</strong> It can repeat itself or get a detail wrong.</li>
+      <li><strong>It only runs while the app is open.</strong> It uses battery, and a long session can warm the phone.</li>
+      <li><strong>There's no cloud copy.</strong> If you lose your phone without a backup, you lose your journal. The app can save a complete copy, photos included, to a place you choose such as iCloud Drive.</li>
+    </ul>
+    <p>You can skip the AI. The app still works without it, and the writing is plainer.</p>
+
+    <h2>Questions to ask any AI journal</h2>
+    <ul>
+      <li>Where does my writing go when the AI reads it?</li>
+      <li>Is my writing used to train models?</li>
+      <li>Can I use the journal with the AI turned off?</li>
+      <li>Do I need an account?</li>
+      <li>Can I export everything, photos included?</li>
+    </ul>
+    <p>The answers are usually in the app's privacy policy. If they aren't there, ask the company before you write anything you'd mind someone reading.</p>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+
+      <h3>Does ReEnchanted send my journal to OpenAI, Google or anyone else?</h3>
+      <p>No. The AI runs on your device. Your Pages aren't sent to us or to any cloud AI.</p>
+
+      <h3>Does it work offline?</h3>
+      <p>Yes, for writing and for the AI. Downloading each month's new story needs a connection.</p>
+
+      <h3>Which devices can run it?</h3>
+      <p>TestFlight needs an iPhone 14 or newer, or an iPad from 2025 or newer, on iOS 17 or later. The app picks the model size for your device.</p>
+
+      <h3>Is it free?</h3>
+      <p>Yes. The app, the AI and every month's story are free. You only pay for printed books.</p>
+    </section>
+
+    <section class="invite" aria-labelledby="invite-title">
+      <h2 id="invite-title">Try ReEnchanted</h2>
+      <p>ReEnchanted is in active development for iPhone and iPad. Leave your email and we'll send you a free TestFlight invite when access opens.</p>
+      <form action="https://buttondown.com/api/emails/embed-subscribe/potions" method="post" target="_blank">
+        <input type="hidden" name="embed" value="1">
+        <input type="hidden" name="tag" value="testflight">
+        <input type="hidden" name="metadata__source" value="guide-private-ai-journal">
+        <label for="invite-email">Your email</label>
+        <input id="invite-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        <button type="submit">Send me the invite ↗</button>
+      </form>
+      <p class="fineprint">Your email goes to Buttondown in a new tab and is only used to send the invite. Buttondown may email you first to confirm it. TestFlight needs an iPhone 14 or newer, or an iPad from 2025 or newer, on iOS 17 or later. Unsubscribe anytime.</p>
+      <p>Or <a href="./">read the whole Book online first →</a></p>
+    </section>
+  </main>
+
+  <footer class="guide-footer">
+    <span>✦ ReEnchanted guides</span>
+    <nav aria-label="Guides and site">
+      <a href="./guides.html">All guides</a>
+      <a href="./printed-journal-book.html">A journal that becomes a printed book</a>
+      <a href="./journal-without-blank-pages.html">A journal without blank pages</a>
+      <a href="./private-ai-journal.html" aria-current="page">A private AI journal</a>
+      <a href="./journal-gift.html">Journal gifts</a>
+      <a href="./one-sentence-journal.html">A one-sentence-a-day journal</a>
+      <a href="./days-blur-together.html">Why do my days blur together?</a>
+      <a href="./day-one-alternative.html">Day One and ReEnchanted</a>
+      <a href="./storyworth-alternative.html">Storyworth and ReEnchanted</a>
+      <a href="./fairyloot-vs-illumicrate-vs-owlcrate.html">FairyLoot vs Illumicrate vs OwlCrate</a>
+      <a href="./fairyloot-waitlist.html">The FairyLoot waitlist</a>
+      <a href="./illumicrate-alternative.html">Illumicrate prices and alternatives</a>
+      <a href="./owlcrate-ya-box-ending.html">OwlCrate's YA box ending</a>
+      <a href="./samples.html">Example printed issues</a>
+      <a href="./">The Book</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+    </nav>
+  </footer>
+</body>
+</html>

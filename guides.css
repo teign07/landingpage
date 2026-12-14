@@ -113,3 +113,14 @@ figure.screen figcaption{font:13px/1.5 var(--sans);color:var(--ink-soft);margin-
 .checked{font:13px/1.6 var(--sans);color:var(--ink-soft);margin:0 0 16px}
 .not-affiliated{font:13px/1.6 var(--sans);color:var(--ink-soft);border-top:1px solid rgba(128,79,36,.25);padding-top:14px;margin-top:34px}
 .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Printed-book mock-ups and the guides index */
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.shelf figure{margin:0}
+.shelf img{width:100%;height:auto;border-radius:4px;box-shadow:0 8px 22px rgba(46,36,26,.22)}
+.shelf figcaption{font:13px/1.5 var(--sans);color:var(--ink-soft);margin-top:6px}
+.guide-list{list-style:none;padding:0}
+.guide-list li{padding:12px 0;border-bottom:1px solid rgba(128,79,36,.2)}
+.guide-list a{font-size:20px}
+.guide-list span{font:15px/1.5 var(--sans);color:var(--ink-soft)}
+@media (max-width:600px){.shelf{grid-template-columns:1fr}}

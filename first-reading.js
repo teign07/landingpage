@@ -69,7 +69,7 @@
     'between-plans',
     'privacy','between-privacy',
     'download','first-wait','between-download',
-    'colophon','between-colophon','first-parting'
+    'jacket-flap','colophon','between-colophon','first-parting'
   ];
   const chapters=new Map(original.map(section=>[section.id,section]));
   for(const item of leaves){const section=document.createElement('section');section.id=item.id;section.dataset.chapter=item.title;section.dataset.kind=item.theme==='hush'?'quiet':'composed';section.dataset.theme=item.theme;section.innerHTML=(item.theme==='encounter'||item.theme==='story')?item.html:`<div class="reading-composition">${item.html}</div>`;chapters.set(item.id,section);}
