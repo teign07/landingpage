@@ -399,3 +399,7 @@ body{background:#0a0816;isolation:isolate}.book-atmosphere{position:fixed;inset:
 .leaf-content .app-shot figcaption, #manuscript .app-shot figcaption { font-style:italic; text-align:center; }
 .leaf-content .app-shot-hero{margin:0}.leaf-content .app-shot-hero img{width:auto!important;max-height:calc(var(--figure-height,290px)*1.38)!important}
 .mockup-label{display:block;font-style:italic;margin-bottom:2px}
+
+/* Footer: guides on one row, the colophon, legal and reading mode on the next. */
+.site-footer nav{row-gap:8px;justify-content:flex-end}.site-footer nav .footer-break{flex-basis:100%;height:0}
+@media(max-width:600px){.site-footer nav{justify-content:center}}
