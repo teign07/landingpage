@@ -25,6 +25,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://reenchanted.app/journaling-is-hard.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://reenchanted.app/private-ai-journal.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>

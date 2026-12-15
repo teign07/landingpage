@@ -2165,8 +2165,7 @@ window.PublicIllumination={
   {
    "id": "weather",
    "pages": [
-    "weather",
-    "location"
+    "weather"
    ],
    "top": "#e0debd",
    "middle": "#b2c4b2",
@@ -2244,16 +2243,6 @@ window.PublicIllumination={
    "accent": "#8c3d45"
   },
   {
-   "id": "creatorNote",
-   "pages": [
-    "creatorNote"
-   ],
-   "top": "#f5d4ab",
-   "middle": "#db9e80",
-   "bottom": "#9e6157",
-   "accent": "#994238"
-  },
-  {
    "id": "illustration",
    "pages": [
     "illustration"
@@ -2262,6 +2251,16 @@ window.PublicIllumination={
    "middle": "#bfad94",
    "bottom": "#857a70",
    "accent": "#4c708a"
+  },
+  {
+   "id": "illuminatedPhoto",
+   "pages": [
+    "illuminatedPhoto"
+   ],
+   "top": "#f5d6a8",
+   "middle": "#d1a175",
+   "bottom": "#8f634c",
+   "accent": "#944f2b"
   }
  ]
 };
