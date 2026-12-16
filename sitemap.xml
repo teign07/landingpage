@@ -2,109 +2,109 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://reenchanted.app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/guides.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/printed-journal-book.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/journal-without-blank-pages.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/journaling-is-hard.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/private-ai-journal.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/journal-gift.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/cozy-journaling-game.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/one-sentence-journal.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/science.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/days-blur-together.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/day-one-alternative.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/storyworth-alternative.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/fairyloot-vs-illumicrate-vs-owlcrate.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/fairyloot-waitlist.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/illumicrate-alternative.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/owlcrate-ya-box-ending.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/samples.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -128,20 +128,35 @@
   </url>
   <url>
     <loc>https://reenchanted.app/wonder-compass/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/wonder-compass/volume-1.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://reenchanted.app/wonder-compass/volume-2.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reenchanted.app/book.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reenchanted.app/quick.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reenchanted.app/why.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
   </url>
 </urlset>

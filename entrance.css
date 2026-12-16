@@ -1,0 +1,71 @@
+:root{color-scheme:dark;--gold:#efd098;--ink:#352112;--night:#111421;--paper:#f6e7c8;--sans:system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 25%,#303448,transparent 75%) fixed,var(--night);color:var(--paper);font:clamp(18px,2vw,21px)/1.52 Georgia,serif}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{color:var(--gold)}
+:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-weight:400;line-height:1.07;letter-spacing:-.035em}
+h1{font-size:clamp(42px,8vw,82px)}
+h2{font-size:clamp(34px,5vw,54px)}
+h3{font-size:1.35em}
+small,.small,footer,header{font:500 14px/1.6 var(--sans)}
+.kicker{font:600 12px/1.6 var(--sans);text-transform:uppercase;letter-spacing:.18em;color:var(--gold)}
+.paper{background:var(--paper) url(assets/book/paper.jpg) center/cover;color:var(--ink);box-shadow:0 18px 40px #0005,inset 0 0 25px #75350c29;border:1px solid #dab879;border-radius:4px}
+.paper a:hover,a.paper:hover{color:#77401c}
+.threshold{min-height:100svh;display:grid;align-content:center;text-align:center;gap:24px;padding:32px 18px}
+.threshold main{width:min(100%,700px);margin:auto}
+.threshold h1{color:#ffe5b7}
+.premise{max-width:510px;margin:12px auto 0;text-wrap:balance}
+.ask{display:block;width:148px;height:116px;object-fit:contain;margin:14px auto -10px}
+.threshold h2{font-size:1.35em;font-style:italic;letter-spacing:0;margin:12px 0 22px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.doors a{position:relative;text-decoration:none;padding:30px 12px;transition:transform .2s}
+.doors a:before{content:'';position:absolute;inset:6px;border:1px solid #98682e73;pointer-events:none}
+.doors strong{display:block;font:normal clamp(29px,4vw,39px)/1.35 Georgia,serif}
+.doors span{display:block;font-size:17px}
+@media(prefers-reduced-motion:no-preference){.doors a:hover{transform:translateY(-4px)}}
+.remember{cursor:pointer;font:14px var(--sans);color:#e0d6c2}
+.remember input{width:17px;height:17px;vertical-align:middle;accent-color:var(--gold)}
+.threshold .prefs{margin-top:22px}
+footer,header,.actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 24px}
+footer{color:var(--gold)}
+.tour{width:min(1050px,91%);margin:auto}
+.tour header{justify-content:space-between;padding:24px 0}
+.brand{font:24px Georgia,serif;text-decoration:none;color:var(--gold)}
+.tour section{margin:clamp(40px,7vw,90px) auto}
+.split{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:5%}
+.tour p,.tour h2,.tour h3,.tour .actions{margin:0 0 20px;text-wrap:pretty}
+.tour h1{font-size:clamp(43px,6vw,76px);margin-bottom:22px;text-wrap:balance}
+.tour .actions{justify-content:flex-start;font:600 16px var(--sans)}
+.button{display:inline-block;background:var(--gold);color:#291b13;padding:14px 20px;border-radius:4px;text-decoration:none}
+.button:hover{background:#ffe4ae;color:#27190c}
+.tour img{display:block;max-width:100%;height:auto;margin:auto}
+.hero img{max-height:490px;filter:drop-shadow(0 20px 20px #0006);transform:rotate(3deg);max-width:91%}
+.tour .paper{padding:clamp(24px,5vw,62px)}
+.tour .paper .kicker{color:#70451f}
+.tour blockquote{font-size:1.18em;margin:20px 0;padding-left:18px;border-left:2px solid #a67134}
+.spread{display:flex;box-shadow:0 10px 24px #36130245}
+.spread img{width:50%;margin:0}
+figcaption{font:14px/1.55 var(--sans);margin-top:14px}
+.tour .story{grid-template-columns:1fr 1.25fr}
+.tour .story img{border-radius:3px}
+.tour footer{padding:25px 0 45px;border-top:1px solid #efd09855}
+.tour form{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.tour input,.tour button{padding:14px;font:16px var(--sans);border:1px solid #684825;border-radius:4px}
+.tour input{min-width:0;flex:1 1 220px;background:#fffaf0;color:var(--ink)}
+.tour button{background:#492b19;color:white;cursor:pointer}
+@media(max-width:680px){
+ .doors,.split,.tour .story{grid-template-columns:1fr;gap:14px}
+ .doors a{padding:15px 10px}
+ .threshold main{max-width:440px}
+ .threshold{padding:20px 16px;gap:18px}
+ .ask{height:84px;margin-top:4px}
+ .threshold h2{margin:10px 0 16px}
+ .tour .hero img{max-height:300px}
+ .tour header{gap:8px}
+ .tour section{margin:32px auto}
+}
+.preview{margin-top:20px}
+.preview summary{cursor:pointer;font:600 16px/1.5 var(--sans);padding:10px 0}
+.preview div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}

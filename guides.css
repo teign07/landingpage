@@ -124,3 +124,8 @@ figure.screen figcaption{font:13px/1.5 var(--sans);color:var(--ink-soft);margin-
 .guide-list a{font-size:20px}
 .guide-list span{font:15px/1.5 var(--sans);color:var(--ink-soft)}
 @media (max-width:600px){.shelf{grid-template-columns:1fr}}
+
+.guide-photo{margin:26px auto;text-align:center}
+.guide-photo img{display:block;width:100%;max-width:460px;max-height:490px;object-fit:contain;margin:auto}
+.guide-photo figcaption{font:14px/1.6 var(--sans);margin-top:10px}
+.book-quote blockquote:first-child,.book-quote blockquote:first-child+figcaption{grid-column:1/-1}
