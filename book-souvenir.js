@@ -18,7 +18,7 @@
   document.addEventListener('click',async event=>{
     const button=event.target.closest('[data-souvenir]');if(!button)return;
     const status=button.parentElement.querySelector('[data-souvenir-status]');
-    button.disabled=true;status.textContent='A moment. I’m finding the edge of the paper.';
+    button.disabled=true;status.textContent='I’m getting your Page ready to download.';
     try{
       await document.fonts.ready;
       const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=1600;
@@ -41,7 +41,7 @@
       if(!blob)throw new Error('No image');
       const url=URL.createObjectURL(blob);const anchor=document.createElement('a');anchor.href=url;anchor.download='a-page-from-reenchanted.png';document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
       status.textContent='Your Page is ready. Check your downloads.';
-    }catch{status.textContent='The paper caught. Please try taking the Page again.';}
+    }catch{status.textContent='I couldn’t save your Page. Please try the download again.';}
     finally{button.disabled=false;}
   });
 })();

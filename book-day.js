@@ -4,21 +4,21 @@
   let weatherLine='',skyKind='',pending=false;
   function clockLine(date=new Date()){
     const hour=date.getHours();
-    if(hour<5)return 'It’s late where you are. The next day has arrived, but you needn’t answer it yet.';
-    if(hour<9)return 'It’s morning where you are. The day has barely begun and already it wants things. Let it wait a minute.';
-    if(hour<17)return 'The day is pretending it’s only work. The day is lying. There are other things happening in it.';
-    if(hour<21)return 'It’s evening where you are. The day is putting things down. Catch one before it rolls under the furniture.';
-    return 'It’s night where you are. You don’t have to make anything useful out of the next few minutes.';
+    if(hour<5)return 'Have you been to sleep yet? I never know whether to call this last night or this morning.';
+    if(hour<9)return 'Good morning. What’s the first thing you heard when you woke up? Did it owe you an apology?';
+    if(hour<17)return 'What’s happened since you got up? I’d like to hear the bit you’d leave out if somebody asked how your day was.';
+    if(hour<21)return 'It’s evening where you are. If you could have five minutes of today over again, which five would you pick?';
+    return 'It’s late. What happened today that you’d still like to remember in a year?';
   }
   function skyLine(code){
     if(code===0)return 'The sky is clear near you. All that room overhead, and here we are looking into a little rectangle.';
-    if(code<=3)return 'There are clouds near you. The sky has brought some paper of its own.';
-    if(code<=48)return 'There’s fog near you. The world has rubbed out its edges. It hasn’t gone anywhere.';
+    if(code<=3)return 'There are clouds near you. Do any of them look like anyone you know?';
+    if(code<=48)return 'There’s fog near you. How much of your street’s missing?';
     if(code<=57)return 'It’s drizzling near you. The sky is writing very small.';
     if(code<=67)return 'It’s raining near you. The outside is tapping. It would like a word.';
-    if(code<=77)return 'There’s snow near you. The sky is giving its paper away.';
+    if(code<=77)return 'There’s snow near you. I’d like to know who made the first footprints.';
     if(code<=82)return 'There are rain showers near you. The sky keeps interrupting itself.';
-    if(code<=86)return 'There are snow showers near you. A few more loose Pages coming down.';
+    if(code<=86)return 'There are snow showers near you. Has any of it stuck to anything yet?';
     return 'There’s a thunderstorm near you. The sky has found its loud voice.';
   }
   // A coarse kind of sky, for pages that want to react without being handed a forecast.

@@ -41,10 +41,10 @@
   let heldPoint=null,hovering=false,catches=0,pocket=[],lastGift='',lastWord='',personal=false,summonedAt=-100,summonedPoint=null;
   let burstAt=-100,burstPoint=null,burstGlyphs=[];
   const gifts=[
-    {id:'comma',mark:',',title:'A comma, still warm',line:'She was saving a pause for later. Here. You can have it.',secret:'There. One small breath. The sentence will wait.'},
+    {id:'comma',mark:',',title:'A comma, still warm',line:'She was saving a pause for later. Here. You can have it.',secret:'There, that’s better. I was getting out of breath.'},
     {id:'stop',mark:'.',title:'A full stop got loose',line:'Put it down carefully. Anything it lands on thinks it’s finished.',secret:'You put it here. Good. The day can keep going.'},
-    {id:'question',mark:'?',title:'A question with no owner',line:'It’s been following her all morning. Perhaps it wants you.',secret:'What nearby thing have you stopped seeing because it’s always there?'},
-    {id:'ellipsis',mark:'…',title:'Three dots. No explanation.',line:'She took these from a sentence that wasn’t done. I can hear it looking for them.',secret:'Somewhere in me, a sentence is holding its breath.'},
+    {id:'question',mark:'?',title:'A question with no owner',line:'It’s been following her all morning. Perhaps it wants you.',secret:'What colour is the nearest door? Did you have to look?'},
+    {id:'ellipsis',mark:'…',title:'Three dots. No explanation.',line:'She took these from a sentence that wasn’t done. I can hear it looking for them.',secret:'I’d tell you how it ends, but…'},
     {id:'dare',mark:'!',title:'A word wants out',line:'She found this in Wicker’s pocket. It’s still trying to shout.',href:'#first-dare',action:'Read Wicker’s dare'},
     {id:'cats',mark:'“ ”',title:'Something is looking back',line:'She stole a pair of quotation marks. There’s something alive between them.',href:'#first-cats',action:'Look between the marks'},
     {id:'fae',mark:';',title:'A note from her own pocket',line:'She dropped her name. Don’t let it blow away.',href:'#note-punctuation-pixie',action:'Read about the Punctuation Pixie'}
