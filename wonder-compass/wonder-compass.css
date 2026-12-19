@@ -145,7 +145,8 @@ p { margin: 0 0 16px; }
   grid-template-areas:
     ".     north  ."
     "west  rose   east"
-    ".     south  .";
+    ".     south  ."
+    ".     rest   .";
   align-items: center; gap: 20px clamp(20px, 3vw, 40px);
   margin: clamp(36px, 6vw, 64px) 0 0;
 }
@@ -154,6 +155,7 @@ p { margin: 0 0 16px; }
 .direction.south { grid-area: south; justify-self: center; text-align: center; }
 .direction.east { grid-area: east; }
 .direction.west { grid-area: west; justify-self: end; text-align: right; }
+.direction.center { grid-area: rest; justify-self: center; text-align: center; margin-top: 12px; }
 .direction h3 { font-size: 15px; letter-spacing: .22em; text-transform: uppercase; margin: 0 0 2px; }
 .direction .hand { display: block; font-size: 24px; line-height: 1.2; margin: 0 0 8px; }
 .direction p { font-size: 17px; margin: 0; }
@@ -326,11 +328,11 @@ p { margin: 0 0 16px; }
   .for-you ul { grid-template-columns: 1fr; gap: 20px; }
   .compass-map {
     grid-template-columns: 1fr;
-    grid-template-areas: "rose" "north" "east" "south" "west";
+    grid-template-areas: "rose" "north" "east" "south" "west" "rest";
     gap: 28px;
   }
   .rose-cell { max-width: 340px; justify-self: center; }
-  .direction, .direction.north, .direction.south, .direction.west {
+  .direction, .direction.north, .direction.south, .direction.west, .direction.center {
     justify-self: start; text-align: left; max-width: var(--measure);
     padding-left: 16px; border-left: 3px solid var(--teal);
   }
