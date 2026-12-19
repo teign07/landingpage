@@ -300,9 +300,9 @@ p { margin: 0 0 16px; }
 }
 .excerpt .chapter-kicker { font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: var(--graphite); text-align: center; margin: 0 0 6px; }
 .excerpt h3 { text-align: center; font-size: 28px; margin: 0 0 28px; }
-.excerpt p { margin: 0; text-indent: 1.4em; }
-.excerpt p.first, .excerpt p.break { text-indent: 0; }
-.excerpt p.break { margin-top: 1.2em; }
+/* Block paragraphs with half a line between them, like the paperbacks and the Kindle edition. */
+.excerpt p { margin: 0 0 .68em; text-indent: 0; }
+.excerpt p.break { margin-top: 1.4em; }
 .excerpt p.key { text-indent: 0; text-align: center; font-style: italic; margin: 1em 0; }
 .excerpt h4 { font: 400 15px/1.4 var(--display); letter-spacing: .2em; text-transform: uppercase; margin: 1.6em 0 .5em; }
 .excerpt .more { text-indent: 0; text-align: center; margin-top: 1.6em; font: 400 22px var(--hand); color: var(--teal); }
