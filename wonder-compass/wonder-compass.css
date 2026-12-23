@@ -270,7 +270,7 @@ p { margin: 0 0 16px; }
 
 /* ------------------------------------------------------------ news */
 
-.news { border-top: 1px solid var(--rule); }
+.news { border-bottom: 1px solid var(--rule); }
 .signup { max-width: 34rem; margin-top: 24px; }
 .signup label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 6px; }
 .signup .row { display: flex; flex-wrap: wrap; gap: 10px; }
